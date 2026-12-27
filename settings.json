@@ -6,9 +6,9 @@
     "type": "offline"
   },
   "server": {
-    "ip": "AttagasaUlagam.aternos.me",
-    "port": 42138,
-    "version": "1.21.11",
+    "ip": "trmserver.aternos.me",
+    "port": 30467,
+    "version": "26.3",
     "try-creative": false
   },
   "position": {
@@ -20,7 +20,7 @@
   "utils": {
     "auto-auth": {
       "enabled": true,
-      "password": "chalol78"
+      "password": "pipo"
     },
     "anti-afk": {
       "enabled": true,
@@ -32,7 +32,6 @@
       "repeat-delay": 120,
       "messages": [
         "I'm a regular player",
-        "Subscribe to Slobos!",
         "I like to play Minecraft!"
       ]
     },
